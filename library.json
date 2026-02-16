@@ -1,0 +1,19 @@
+{
+    "name": "AP_INA226",
+    "version": "1.0.0",
+    "releaseDate": "2026-02-16",
+    "description": "INA226 voltage/current/power monitor driver for ESP-IDF new I2C master API",
+    "keywords": ["ina226", "voltage", "current", "power", "i2c", "esp-idf", "esp32"],
+    "authors": [
+        {
+            "name": "Petr Adámek"
+        }
+    ],
+    "license": "UNLICENSED",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/valachbastl/AP_INA226.git"
+    },
+    "frameworks": ["espidf"],
+    "platforms": ["espressif32"]
+}
